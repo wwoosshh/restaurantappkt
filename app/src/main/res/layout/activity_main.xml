@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- 앱 제목 -->
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_title"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/primary_color"
+            android:layout_marginBottom="10dp" />
+
+        <!-- 실행 횟수 표시 -->
+        <TextView
+            android:id="@+id/textViewLaunchCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚀 앱 실행 횟수: 1회"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 환영 메시지 -->
+        <TextView
+            android:id="@+id/textViewWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_message"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 검색 기록 표시 -->
+        <TextView
+            android:id="@+id/textViewSearchHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:padding="8dp"
+            android:background="@drawable/search_history_background"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone" />
+
+        <!-- 카테고리 선택 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="음식 카테고리:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/buttonCategoryAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="전체"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_selected"
+                    android:textColor="@color/white"
+                    android:layout_marginRight="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+                <Button
+                    android:id="@+id/buttonCategoryKorean"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="한식"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_normal"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginRight="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+                <Button
+                    android:id="@+id/buttonCategoryChinese"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="중식"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_normal"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginRight="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+                <Button
+                    android:id="@+id/buttonCategoryJapanese"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="일식"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_normal"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginRight="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+                <Button
+                    android:id="@+id/buttonCategoryWestern"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="양식"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_normal"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginRight="8dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+                <Button
+                    android:id="@+id/buttonCategoryCafe"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="카페"
+                    android:textSize="14sp"
+                    android:background="@drawable/category_button_normal"
+                    android:textColor="@color/text_primary"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp" />
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <!-- 지역 입력 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="검색할 지역:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/editTextLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_location"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 검색 버튼 -->
+        <Button
+            android:id="@+id/buttonSearch"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="맛집 검색하기"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/button_background"
+            android:textColor="@color/white"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 결과 표시 영역 -->
+        <TextView
+            android:id="@+id/textViewResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="20dp" />
+
+        <!-- 추가 버튼들 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="30dp">
+
+            <Button
+                android:id="@+id/buttonFavorites"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="즐겨찾기"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/button_secondary"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/buttonSettings"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="설정"
+                android:layout_marginLeft="10dp"
+                android:background="@drawable/button_secondary"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">나만의 맛집 찾기</string>
+    <string name="app_title">나만의 맛집 찾기</string>
+    <string name="welcome_message">맛있는 맛집을 찾아보세요!</string>
+    <string name="hint_location">예: 강남역, 홍대입구, 명동역, 건대입구, 신촌, 서면</string>
+</resources>
